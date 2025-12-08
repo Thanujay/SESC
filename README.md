@@ -57,19 +57,19 @@ SESC tool have 3 sub-functions as given below,
 #### Single Mode
 Run a single query conversion (To convert the ENSG gene ID to HGNC gene symbol) as given below,
 ```R
-Rscript SESC_v0.2.R -m single -q ENSG00000012048 -a ensembl_gene_id,hgnc_symbol -f ensembl_gene_id -o stdout --org hsapiens_gene_ensembl
+Rscript SESC_v0.3.R -m single -q ENSG00000012048 -a ensembl_gene_id,hgnc_symbol -f ensembl_gene_id -o stdout --org hsapiens_gene_ensembl
 ```
 
 #### Batch Mode
 Run a batch conversion (To convert the multiple ENSG gene IDs to respective HGNC gene symbols) as given below,
 ```R
-Rscript SESC_v0.2.R -m batch -i test_batch.txt -a ensembl_gene_id,hgnc_symbol -f ensembl_gene_id -o test_batch_output.txt --org hsapiens_gene_ensembl
+Rscript SESC_v0.3.R -m batch -i test_batch.txt -a ensembl_gene_id,hgnc_symbol -f ensembl_gene_id -o test_batch_output.txt --org hsapiens_gene_ensembl
 ```
 
 #### Features
 Function to print all the features available in the human biomaRt DB
 ```R
-Rscript SESC_v0.2.R -m features --org hsapiens_gene_ensembl
+Rscript SESC_v0.3.R -m features --org hsapiens_gene_ensembl
 ```
 ## Arguments
 
@@ -96,7 +96,7 @@ ENSG00000155657
 
 ### Running Command
 ```R
-Rscript SESC_v0.2.R -m batch -i genes.txt -a ensembl_gene_id,hgnc_symbol -f ensembl_gene_id -o genes_output.txt --org hsapiens_gene_ensembl
+Rscript SESC_v0.3.R -m batch -i genes.txt -a ensembl_gene_id,hgnc_symbol -f ensembl_gene_id -o genes_output.txt --org hsapiens_gene_ensembl
 ```
 
 ### Output (genes_output.txt)
@@ -112,7 +112,7 @@ Rscript SESC_v0.2.R -m batch -i genes.txt -a ensembl_gene_id,hgnc_symbol -f ense
  - Please note that available features may vary between organisms. It is recommended to run the features mode for your organism of interest to identify the appropriate identifier(s) for conversion.
    Example single mode run on Mus musculus:
    ```R
-   Rscript SESC_v0.2.R -m single -q ENSMUSG00000017167 -a ensembl_gene_id,mgi_symbol -f ensembl_gene_id -o stdout --org mmusculus_gene_ensembl
+   Rscript SESC_v0.3.R -m single -q ENSMUSG00000017167 -a ensembl_gene_id,mgi_symbol -f ensembl_gene_id -o stdout --org mmusculus_gene_ensembl
    ```
 
 ## Contributions
