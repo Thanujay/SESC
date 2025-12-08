@@ -101,7 +101,7 @@ Rscript SESC_v0.3.R -m batch -i genes.txt -a ensembl_gene_id,hgnc_symbol -f ense
 
 ### Output (genes_output.txt)
 
-| ensembl_gene_id |	hgnc_symbol |
+| query_id        |	hgnc_symbol |
 | --------------  |:-----------:|
 | ENSG00000141510 |	TP53        |
 | ENSG00000155657 | TTN         |
